@@ -1,0 +1,110 @@
+<template>
+    <section class="timeline-shell" aria-labelledby="page-title">
+        <div class="intro">
+            <p class="eyebrow">{labels.title}</p>
+            <h1 id="page-title">{labels.title}</h1>
+            <p class="intro-copy">{labels.intro}</p>
+        </div>
+
+        <template if:true={isLoading}>
+            <div class="message" role="status" aria-live="polite">{labels.loading}</div>
+        </template>
+        <template if:true={hasError}>
+            <div class="message message-error" role="alert">{labels.loadError}</div>
+        </template>
+        <template if:true={showNoContext}>
+            <div class="message" role="status">{labels.noContext}</div>
+        </template>
+        <template if:true={showNoReturns}>
+            <div class="message" role="status">{labels.noReturns}</div>
+        </template>
+
+        <template for:each={returns} for:item="returnItem">
+            <article key={returnItem.returnOrderId} class="return-card">
+                <header class="status-header">
+                    <div>
+                        <h2>{labels.timelineHeading}</h2>
+                        <p class="return-reference">{labels.reference}: <strong>{returnItem.returnOrderNumber}</strong></p>
+                    </div>
+                    <span class="status-badge">{returnItem.currentStatusLabel}</span>
+                </header>
+
+                <div class="details-grid">
+                    <template if:true={returnItem.showRmaNumber}>
+                        <div class="detail">
+                            <span>{labels.rmaNumber}</span>
+                            <strong>{returnItem.rmaNumber}</strong>
+                        </div>
+                    </template>
+                    <template if:true={returnItem.submittedAt}>
+                        <div class="detail">
+                            <span>{labels.submitted}</span>
+                            <strong><lightning-formatted-date-time value={returnItem.submittedAt} year="numeric" month="short" day="2-digit"></lightning-formatted-date-time></strong>
+                        </div>
+                    </template>
+                    <template if:true={returnItem.showLastUpdated}>
+                        <div class="detail">
+                            <span>{labels.lastUpdated}</span>
+                            <strong><lightning-formatted-date-time value={returnItem.statusSyncedAt} year="numeric" month="short" day="2-digit" hour="2-digit" minute="2-digit"></lightning-formatted-date-time></strong>
+                        </div>
+                    </template>
+                </div>
+
+                <template if:true={returnItem.requestNeedsHelp}>
+                    <div class="notice" role="status">
+                        <strong>{labels.exceptionTitle}</strong>
+                        <p>{labels.exceptionMessage}</p>
+                    </div>
+                </template>
+
+                <ol class="timeline" aria-label={labels.timelineHeading}>
+                    <template for:each={returnItem.steps} for:item="step">
+                        <li key={step.key} class={step.className} aria-current={step.current}>
+                            <span class="marker" aria-hidden="true">{step.marker}</span>
+                            <div class="step-copy">
+                                <h3>{step.title}</h3>
+                                <p>{step.description}</p>
+                            </div>
+                        </li>
+                    </template>
+                </ol>
+
+                <section class="lines-panel" aria-label={labels.linesHeading}>
+                    <h3>{labels.linesHeading}</h3>
+                    <template if:true={returnItem.hasLines}>
+                        <template for:each={returnItem.lines} for:item="line">
+                            <div key={line.lineId} class="line-row">
+                                <div>
+                                    <span class="line-label">{labels.lineLabel} {line.displayLineNumber}</span>
+                                    <p>{labels.quantityReceived}</p>
+                                </div>
+                                <template if:true={line.hasReceiptQuantity}>
+                                    <span class="receipt-badge"><lightning-formatted-number value={line.quantityReceived} maximum-fraction-digits="3"></lightning-formatted-number></span>
+                                </template>
+                                <template if:false={line.hasReceiptQuantity}>
+                                    <span class="receipt-pending">{labels.receiptPending}</span>
+                                </template>
+                            </div>
+                        </template>
+                    </template>
+                    <template if:false={returnItem.hasLines}>
+                        <p class="muted">{labels.receiptPending}</p>
+                    </template>
+                </section>
+
+                <section class="credit-panel" aria-label={labels.creditHeading}>
+                    <h3>{labels.creditHeading}</h3>
+                    <template if:true={returnItem.creditConfirmed}>
+                        <dl class="credit-details">
+                            <div><dt>{labels.creditMemoNumber}</dt><dd>{returnItem.creditMemoNumber}</dd></div>
+                            <div><dt>{labels.creditAmount}</dt><dd><lightning-formatted-number value={returnItem.creditMemoAmount} format-style="currency"></lightning-formatted-number></dd></div>
+                        </dl>
+                    </template>
+                    <template if:false={returnItem.creditConfirmed}>
+                        <p class="muted">{labels.creditPending}</p>
+                    </template>
+                </section>
+            </article>
+        </template>
+    </section>
+</template>

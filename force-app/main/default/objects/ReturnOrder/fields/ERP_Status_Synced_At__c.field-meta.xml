@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ERP_Status_Synced_At__c</fullName>
+    <description>Timestamp when an authoritative ERP status value was last received.</description>
+    <inlineHelpText>Set only when confirmed ERP status data is synchronized.</inlineHelpText>
+    <label>ERP Status Synced At</label>
+    <required>false</required>
+    <type>DateTime</type>
+</CustomField>
