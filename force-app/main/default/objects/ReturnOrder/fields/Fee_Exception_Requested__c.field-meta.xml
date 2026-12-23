@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fee_Exception_Requested__c</fullName>
+    <description>Indicates that this return includes a fee exception requiring approval.</description>
+    <defaultValue>false</defaultValue>
+    <label>Fee Exception Requested</label>
+    <type>Checkbox</type>
+</CustomField>

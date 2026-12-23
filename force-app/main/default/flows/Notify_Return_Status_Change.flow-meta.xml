@@ -5,8 +5,12 @@
         <label>Send Return Status Email</label>
         <locationX>176</locationX>
         <locationY>158</locationY>
+        <connector>
+            <targetReference>Check_Approval_Status_Changed</targetReference>
+        </connector>
         <actionName>emailSimple</actionName>
         <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
         <inputParameters>
             <name>emailSubject</name>
             <value>
@@ -49,21 +53,285 @@
                 <booleanValue>false</booleanValue>
             </value>
         </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Approval_Pending_Email</name>
+        <label>Send return approval pending email</label>
+        <locationX>428</locationX>
+        <locationY>398</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
         <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <elementReference>$Label.ReturnApprovalEmailPendingSubject</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>$Label.ReturnApprovalEmailPendingIntro</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <stringValue>CurrentUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>recipientId</name>
+            <value>
+                <elementReference>$Record.ContactId</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>relatedRecordId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>useEmailTemplate</name>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Approval_Approved_Email</name>
+        <label>Send return approval approved email</label>
+        <locationX>680</locationX>
+        <locationY>398</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <elementReference>$Label.ReturnApprovalEmailApprovedSubject</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>$Label.ReturnApprovalEmailApprovedIntro</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <stringValue>CurrentUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>recipientId</name>
+            <value>
+                <elementReference>$Record.ContactId</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>relatedRecordId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>useEmailTemplate</name>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Approval_Rejected_Email</name>
+        <label>Send return approval rejected email</label>
+        <locationX>932</locationX>
+        <locationY>398</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <elementReference>$Label.ReturnApprovalEmailRejectedSubject</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>$Label.ReturnApprovalEmailRejectedIntro</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <stringValue>CurrentUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>recipientId</name>
+            <value>
+                <elementReference>$Record.ContactId</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>relatedRecordId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>useEmailTemplate</name>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputParameters>
         <nameSegment>emailSimple</nameSegment>
         <offset>0</offset>
     </actionCalls>
     <apiVersion>67.0</apiVersion>
-    <description>Sends a concise email to the Return Order contact when a nonblank ERP return status changes. Updates to the sync timestamp alone do not send email.</description>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>Preserves the existing ERP return-status email and sends a concise email to the Return Order contact when approval status changes to Pending, Approved, or Rejected. Updates to the ERP sync timestamp alone do not send email.</description>
     <label>Notify Return Status Change</label>
     <processType>AutoLaunchedFlow</processType>
+    <decisions>
+        <name>Check_ERP_Status_Changed</name>
+        <label>Check ERP return status change</label>
+        <locationX>176</locationX>
+        <locationY>278</locationY>
+        <defaultConnector>
+            <targetReference>Check_Approval_Status_Changed</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No ERP status change</defaultConnectorLabel>
+        <rules>
+            <name>ERP_Return_Status_Changed</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.ERP_Return_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record__Prior.ERP_Return_Status__c</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.ERP_Return_Status__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Return_Status_Email</targetReference>
+            </connector>
+            <label>ERP status changed</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Approval_Status_Changed</name>
+        <label>Check return approval status change</label>
+        <locationX>428</locationX>
+        <locationY>398</locationY>
+        <defaultConnectorLabel>No approval status change</defaultConnectorLabel>
+        <rules>
+            <name>Approval_Pending</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Return_Approval_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Pending</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record__Prior.Return_Approval_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Pending</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Approval_Pending_Email</targetReference>
+            </connector>
+            <label>Approval pending</label>
+        </rules>
+        <rules>
+            <name>Approval_Approved</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Return_Approval_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Approved</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record__Prior.Return_Approval_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Approved</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Approval_Approved_Email</targetReference>
+            </connector>
+            <label>Approval approved</label>
+        </rules>
+        <rules>
+            <name>Approval_Rejected</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Return_Approval_Status__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Rejected</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record__Prior.Return_Approval_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Rejected</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Approval_Rejected_Email</targetReference>
+            </connector>
+            <label>Approval rejected</label>
+        </rules>
+    </decisions>
     <start>
         <locationX>50</locationX>
         <locationY>0</locationY>
         <connector>
-            <targetReference>Send_Return_Status_Email</targetReference>
+            <targetReference>Check_ERP_Status_Changed</targetReference>
         </connector>
-        <filterFormula>AND(NOT(ISBLANK(TEXT({!$Record.ERP_Return_Status__c}))), TEXT({!$Record.ERP_Return_Status__c}) &lt;&gt; TEXT({!$Record__Prior.ERP_Return_Status__c}), NOT(ISBLANK({!$Record.ContactId})), NOT(ISBLANK({!$Record.Contact.Email})))</filterFormula>
+        <filterFormula>AND(NOT(ISBLANK({!$Record.ContactId})), NOT(ISBLANK({!$Record.Contact.Email})), OR(AND(NOT(ISBLANK(TEXT({!$Record.ERP_Return_Status__c}))), TEXT({!$Record.ERP_Return_Status__c}) &lt;&gt; TEXT({!$Record__Prior.ERP_Return_Status__c})), AND(TEXT({!$Record.Return_Approval_Status__c}) &lt;&gt; TEXT({!$Record__Prior.Return_Approval_Status__c}), OR(TEXT({!$Record.Return_Approval_Status__c}) = "Pending", TEXT({!$Record.Return_Approval_Status__c}) = "Approved", TEXT({!$Record.Return_Approval_Status__c}) = "Rejected"))))</filterFormula>
         <object>ReturnOrder</object>
         <recordTriggerType>Update</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
