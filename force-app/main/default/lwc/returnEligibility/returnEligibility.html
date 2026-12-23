@@ -1,0 +1,79 @@
+<template>
+    <section class="return-panel" aria-labelledby="return-title">
+        <header class="panel-header">
+            <div>
+                <h2 id="return-title">{labels.title}</h2>
+                <p>{labels.intro}</p>
+            </div>
+        </header>
+
+        <template lwc:if={isLoading}>
+            <div class="state-message" role="status" aria-live="polite">{labels.loading}</div>
+        </template>
+        <template lwc:elseif={loadError}>
+            <div class="state-message error" role="alert">{labels.loadError}</div>
+            <lightning-button label={labels.refresh} onclick={handleRefresh}></lightning-button>
+        </template>
+        <template lwc:elseif={missingOrderId}>
+            <div class="state-message" role="status">{labels.noOrder}</div>
+        </template>
+        <template lwc:elseif={hasLines}>
+            <h3 class="lines-title">{labels.orderLines}</h3>
+            <div class="line-list">
+                <template for:each={lines} for:item="line">
+                    <article key={line.orderItemSummaryId} class={line.cardClass}>
+                        <div class="selection-control">
+                            <lightning-input type="checkbox" label={labels.selectLine} variant="label-hidden"
+                                checked={line.selected} disabled={line.selectionDisabled}
+                                aria-describedby={line.descriptionId}
+                                data-line-id={line.orderItemSummaryId} onchange={handleSelectionChange}>
+                            </lightning-input>
+                        </div>
+                        <div class="line-content">
+                            <div class="line-heading">
+                                <div id={line.descriptionId}>
+                                    <p class="line-number">{labels.line} {line.lineNumber}</p>
+                                    <h4>{line.productName}</h4>
+                                    <p class="sku">{line.sku}</p>
+                                </div>
+                                <span class={line.statusClass}>{line.statusLabel}</span>
+                            </div>
+                            <dl class="line-details">
+                                <dt>{labels.shipDate}</dt>
+                                <dd><lightning-formatted-date-time value={line.shipDate} year="numeric" month="short" day="2-digit" time-zone="UTC"></lightning-formatted-date-time></dd>
+                                <dt>{labels.available}</dt>
+                                <dd><lightning-formatted-number value={line.availableQuantity} maximum-fraction-digits="3"></lightning-formatted-number></dd>
+                            </dl>
+                            <template lwc:if={line.message}>
+                                <p class="line-message" role="status">{line.message}</p>
+                            </template>
+                            <template lwc:if={line.showControls}>
+                                <div class="controls">
+                                    <lightning-input type="number" label={labels.quantity} value={line.requestedQuantity}
+                                        max={line.availableQuantity} step="any" data-line-id={line.orderItemSummaryId}
+                                        onchange={handleQuantityChange} disabled={line.selectionDisabled}>
+                                    </lightning-input>
+                                    <lightning-combobox label={labels.condition} value={line.returnCondition}
+                                        options={conditionOptions} data-line-id={line.orderItemSummaryId}
+                                        onchange={handleConditionChange} disabled={line.conditionDisabled}>
+                                    </lightning-combobox>
+                                </div>
+                            </template>
+                        </div>
+                    </article>
+                </template>
+            </div>
+            <div class="actions">
+                <p class="selection-count" aria-live="polite">{selectedCountLabel}</p>
+                <lightning-button variant="brand" label={labels.reviewButton} onclick={handleReview}
+                    disabled={isReviewDisabled}></lightning-button>
+            </div>
+        </template>
+        <template lwc:else>
+            <div class="state-message" role="status">{labels.noLines}</div>
+        </template>
+        <template lwc:if={actionMessage}>
+            <div class={actionMessageClass} role="status" aria-live="polite">{actionMessage}</div>
+        </template>
+    </section>
+</template>

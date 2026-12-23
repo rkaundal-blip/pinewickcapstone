@@ -321,6 +321,318 @@
         <value>Illustrative claims workflow</value>
     </labels>
     <labels>
+        <fullName>SR12_Title</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return eligibility title</shortDescription>
+        <value>Return eligibility</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Intro</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return eligibility introduction</shortDescription>
+        <value>Choose eligible order lines and quantities to review a return.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_NoOrder</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order summary missing</shortDescription>
+        <value>Open an order to see return eligibility.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Loading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Loading return eligibility</shortDescription>
+        <value>Loading order lines…</value>
+    </labels>
+    <labels>
+        <fullName>SR12_LoadError</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return eligibility loading failure</shortDescription>
+        <value>We couldn’t load return eligibility. Refresh the page or contact support.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Retry</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Refresh return eligibility</shortDescription>
+        <value>Refresh eligibility</value>
+    </labels>
+    <labels>
+        <fullName>SR12_OrderLines</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order lines heading</shortDescription>
+        <value>Order lines</value>
+    </labels>
+    <labels>
+        <fullName>SR12_NoLines</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No lines available</shortDescription>
+        <value>No shipped order lines are available for return.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Line</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Line number label</shortDescription>
+        <value>Line</value>
+    </labels>
+    <labels>
+        <fullName>SR12_ShipDate</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Ship date label</shortDescription>
+        <value>Shipped</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Available</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Available quantity label</shortDescription>
+        <value>Remaining quantity</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Quantity</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Request quantity label</shortDescription>
+        <value>Request quantity</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Condition</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return condition label</shortDescription>
+        <value>Item condition</value>
+    </labels>
+    <labels>
+        <fullName>SR12_New</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New return condition</shortDescription>
+        <value>New</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Opened</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Opened return condition</shortDescription>
+        <value>Opened</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Used</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Used return condition</shortDescription>
+        <value>Used</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Eligible</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligible line status</shortDescription>
+        <value>Eligible</value>
+    </labels>
+    <labels>
+        <fullName>SR12_StandardWindow</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Standard order window</shortDescription>
+        <value>30-day standard return window</value>
+    </labels>
+    <labels>
+        <fullName>SR12_BlanketWindow</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Blanket release window</shortDescription>
+        <value>90-day blanket-release return window</value>
+    </labels>
+    <labels>
+        <fullName>SR12_OutsideWindow</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Outside return window reason</shortDescription>
+        <value>This order line is outside its return window.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_NotReturnable</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Non-returnable category reason</shortDescription>
+        <value>This product category is not returnable.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_UnknownCategory</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Unmapped category reason</shortDescription>
+        <value>Return eligibility is unavailable because this product category hasn’t been mapped.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_CategoryConflict</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Product and ERP category conflict</shortDescription>
+        <value>Return eligibility is unavailable because the product and order category data don’t match.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_MissingShipDate</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Missing actual ship date</shortDescription>
+        <value>Return eligibility is unavailable because the actual ship date is missing.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_FutureShipDate</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Future ship date</shortDescription>
+        <value>Return eligibility is unavailable because the ship date is in the future.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_UnknownWindow</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Unknown return window reason</shortDescription>
+        <value>Return eligibility is unavailable because the order type isn’t configured.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_WarrantyRoute</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty route reason</shortDescription>
+        <value>This item isn’t eligible for return and should be submitted through warranty support.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_NoQuantity</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No remaining quantity</shortDescription>
+        <value>No quantity remains available to return for this line.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_QuantityInvalid</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Invalid quantity error</shortDescription>
+        <value>Enter a quantity greater than zero.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_QuantityExceeded</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Quantity exceeds remaining</shortDescription>
+        <value>The requested quantity exceeds the line’s remaining returnable quantity.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_SelectLine</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select a return line</shortDescription>
+        <value>Select this line for return review</value>
+    </labels>
+    <labels>
+        <fullName>SR12_ReviewButton</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Review return button</shortDescription>
+        <value>Review selected lines</value>
+    </labels>
+    <labels>
+        <fullName>SR12_SelectEligible</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select eligible line message</shortDescription>
+        <value>Select at least one eligible order line.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_Refresh</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Refresh lines button</shortDescription>
+        <value>Reload order lines</value>
+    </labels>
+    <labels>
+        <fullName>SR12_NotEligible</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Ineligible line status</shortDescription>
+        <value>Not eligible</value>
+    </labels>
+    <labels>
+        <fullName>SR12_WarrantyStatus</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty path status</shortDescription>
+        <value>Warranty path</value>
+    </labels>
+    <labels>
+        <fullName>SR12_SelectedLines</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Selected return line count</shortDescription>
+        <value>Selected lines: {0}</value>
+    </labels>
+    <labels>
+        <fullName>SR12_ConditionInvalid</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Invalid return condition</shortDescription>
+        <value>Choose a valid item condition before continuing.</value>
+    </labels>
+    <labels>
+        <fullName>SR12_DuplicateLine</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Duplicate order line selection</shortDescription>
+        <value>Select each order line only once.</value>
+    </labels>
+    <labels>
         <fullName>ReturnStatusTitle</fullName>
         <categories>Returns</categories>
         <language>en_US</language>

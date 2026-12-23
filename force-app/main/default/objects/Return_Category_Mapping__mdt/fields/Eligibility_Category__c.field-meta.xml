@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Eligibility_Category__c</fullName>
+    <description>Return policy category associated with the ERP category code in the record DeveloperName.</description>
+    <label>Eligibility Category</label>
+    <length>40</length>
+    <type>Text</type>
+</CustomField>

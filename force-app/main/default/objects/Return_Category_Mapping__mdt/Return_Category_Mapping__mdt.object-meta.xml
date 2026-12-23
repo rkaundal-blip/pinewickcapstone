@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Initial ERP return-category mappings based on project sample data; verify authoritative ERP codes before production use.</description>
+    <label>Return Category Mapping</label>
+    <pluralLabel>Return Category Mappings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Return_Eligibility_Category__c</fullName>
+    <description>Product-level return eligibility category used with the ERP category-code policy mapping.</description>
+    <label>Return Eligibility Category</label>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Standard</fullName><default>false</default><label>Standard</label></value>
+            <value><fullName>Cut to Length</fullName><default>false</default><label>Cut to Length</label></value>
+            <value><fullName>Hose</fullName><default>false</default><label>Hose</label></value>
+            <value><fullName>Special Order</fullName><default>false</default><label>Special Order</label></value>
+            <value><fullName>Safety Gear</fullName><default>false</default><label>Safety Gear</label></value>
+            <value><fullName>Power Tool</fullName><default>false</default><label>Power Tool</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
