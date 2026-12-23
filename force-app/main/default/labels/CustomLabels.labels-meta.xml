@@ -896,4 +896,260 @@
         <shortDescription>Status update email body</shortDescription>
         <value>A return associated with your order has a new status. Sign in to your Pinewick account to review the latest return timeline and confirmed credit details, if available.</value>
     </labels>
+    <labels>
+        <fullName>ReturnApprovalActionLabel</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Action to resolve a return approval</shortDescription>
+        <value>Resolve Return Approval</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalActionIntro</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return approval decision introduction</shortDescription>
+        <value>Review the return and record your approval decision.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalDecisionPrompt</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approval decision prompt</shortDescription>
+        <value>Choose whether to approve or reject this return.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalApproveLabel</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approve decision label</shortDescription>
+        <value>Approve</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalRejectLabel</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reject decision label</shortDescription>
+        <value>Reject</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalDecisionReasonLabel</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Overall decision reason label</shortDescription>
+        <value>Decision reason</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalDecisionReasonHelp</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Decision reason guidance</shortDescription>
+        <value>Enter the reason for approving or rejecting this return (255 characters maximum).</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalFeeReasonTitle</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Fee exception reasons screen title</shortDescription>
+        <value>Fee exception line reasons</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalFeeReasonIntro</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Shared fee exception reason screen introduction</shortDescription>
+        <value>Enter one reason for the fee exception. It will be saved to every Fee line in this return.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalFeeReasonLabel</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Shared fee exception reason field label</shortDescription>
+        <value>Fee exception reason</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalMissingApprover</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Missing approver message</shortDescription>
+        <value>No approver is assigned to this return. Contact your Salesforce administrator.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalUnauthorized</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Unauthorized approver message</shortDescription>
+        <value>You are not assigned to approve this return.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalNoLongerPending</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return is not pending message</shortDescription>
+        <value>This return is no longer awaiting approval.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalSaveSuccess</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Decision saved confirmation</shortDescription>
+        <value>Your decision has been saved.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalSaveError</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Decision save error message</shortDescription>
+        <value>We couldn't save the decision. No approval status was changed. Try again or contact your Salesforce administrator.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEmailPendingSubject</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer email subject for pending approval</shortDescription>
+        <value>Return approval is pending</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEmailPendingIntro</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer email text for pending approval</shortDescription>
+        <value>Your return is awaiting approval. We will update you when a decision is made.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEmailApprovedSubject</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer email subject for an approved return</shortDescription>
+        <value>Return approved</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEmailApprovedIntro</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer email text for an approved return</shortDescription>
+        <value>Your return has been approved.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEmailRejectedSubject</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer email subject for a rejected return</shortDescription>
+        <value>Return not approved</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEmailRejectedIntro</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer email text for a rejected return</shortDescription>
+        <value>Your return was not approved.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEmailApproverSubject</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approver email subject for a pending return</shortDescription>
+        <value>Return approval requested</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEmailApproverIntro</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approver email body for a pending return</shortDescription>
+        <value>A return requires your approval. Open the Return Order and select Resolve Return Approval.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalFeeReasonHelp</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Shared fee exception reason guidance</shortDescription>
+        <value>This reason will be copied to each Fee line in the return (255 characters maximum).</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalReturnNotFound</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Missing Return Order screen message</shortDescription>
+        <value>The return order could not be found. Close this window and open the action from the return order record.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalInvalidRequest</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Invalid approval action input</shortDescription>
+        <value>The approval request is incomplete. Close and reopen the action from the return order.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalDecisionReasonRequired</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Required decision reason message</shortDescription>
+        <value>Enter a reason for this approval decision.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalDecisionReasonTooLong</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Decision reason length message</shortDescription>
+        <value>Decision reason must be 255 characters or fewer.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalFeeReasonRequired</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Required shared fee reason message</shortDescription>
+        <value>Enter one shared reason for the fee exception.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalFeeReasonTooLong</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Fee reason length message</shortDescription>
+        <value>Fee exception reason must be 255 characters or fewer.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalFeeLineMissing</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Missing fee exception line message</shortDescription>
+        <value>This return has no Fee line to record the exception reason. Contact your Salesforce administrator.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnApprovalEvaluationWriteError</fullName>
+        <categories>Returns Approval</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approval status write failure message</shortDescription>
+        <value>The return approval status could not be saved. Try again or contact your Salesforce administrator.</value>
+    </labels>
 </CustomLabels>

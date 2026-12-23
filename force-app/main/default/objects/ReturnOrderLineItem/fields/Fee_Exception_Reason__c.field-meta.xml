@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fee_Exception_Reason__c</fullName>
+    <description>Reason for an approved fee exception on this return line.</description>
+    <label>Fee Exception Reason</label>
+    <length>255</length>
+    <type>Text</type>
+</CustomField>
