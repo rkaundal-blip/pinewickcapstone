@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>PinewickReturnsDemoApprovalReasonLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approval reason field label</shortDescription>
+        <value>Decision reason</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoApprovalsHint</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approval queue hint</shortDescription>
+        <value>Sample exceptions illustrate the greater-than-$2,000 threshold and the fee-exception reason requirement.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoApprovalsNote</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approval demo boundary</shortDescription>
+        <value>Approval actions are illustrative and are not recorded.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoApprovalsTab</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approvals tab</shortDescription>
+        <value>Approvals</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoApprovalsTitle</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approvals queue title</shortDescription>
+        <value>Approval work queue</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoApproverLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approver field label</shortDescription>
+        <value>Approver</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoColAccount</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Account column label</shortDescription>
+        <value>Account</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoColAmount</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Amount column label</shortDescription>
+        <value>Amount</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoColFee</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Restocking fee column label</shortDescription>
+        <value>Restocking fee</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoColReference</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return reference column label</shortDescription>
+        <value>Reference</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoColStatus</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status column label</shortDescription>
+        <value>Status</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoCreditLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit status label</shortDescription>
+        <value>Credit state</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoDecisionLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty decision label</shortDescription>
+        <value>Decision</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoDetailTitle</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return details title</shortDescription>
+        <value>Request and status</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoFeeLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Restocking fee label</shortDescription>
+        <value>Restocking fee</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoManufacturerLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manufacturer field label</shortDescription>
+        <value>Manufacturer</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoNoWritesNotice</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample-only boundary</shortDescription>
+        <value>This demo does not read or change Salesforce records and does not call the ERP or other external systems.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoQueueHint</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return queue hint</shortDescription>
+        <value>Select a sample request to review its fee, route, RMA, and credit state.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoQueueTitle</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return queue title</shortDescription>
+        <value>Sample return queue</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoReturnsTab</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Returns tab</shortDescription>
+        <value>Returns</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoRmaLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA number label</shortDescription>
+        <value>RMA number</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoRouteLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return route label</shortDescription>
+        <value>Return route</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoSampleNotice</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample-only notice heading</shortDescription>
+        <value>Illustrative sample data</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoServiceDateLabel</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>In-service date field label</shortDescription>
+        <value>In-service date</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoSimulateHint</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Simulate RMA hint</shortDescription>
+        <value>Changes only this browser session’s sample state; no record is saved.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoSimulateRmaButton</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Simulate RMA button label</shortDescription>
+        <value>Simulate RMA confirmation</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoStageCredited</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credited status stage</shortDescription>
+        <value>Credited</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoStageReceived</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Received status stage</shortDescription>
+        <value>Received</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoStageRequested</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Requested status stage</shortDescription>
+        <value>Requested</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoStageRma</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA issued status stage</shortDescription>
+        <value>RMA Issued</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoSubtitle</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Internal demo subtitle</shortDescription>
+        <value>Internal staff walkthrough for return status, approval, and warranty claim journeys.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoTitle</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Internal demo title</shortDescription>
+        <value>Pinewick Returns &amp; Warranty Demo</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoWarrantyPending</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty pending status</shortDescription>
+        <value>Pending decision · not final</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoWarrantyStepOne</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty workflow step one</shortDescription>
+        <value>Capture product, serial, purchase, service, and problem details.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoWarrantyStepThree</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty workflow step three</shortDescription>
+        <value>Record the manufacturer decision as pending or final.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoWarrantyStepTwo</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty workflow step two</shortDescription>
+        <value>Prepare the approved manufacturer submission file.</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoWarrantyTab</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty claims tab</shortDescription>
+        <value>Warranty Claims</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoWarrantyTitle</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty claim title</shortDescription>
+        <value>Sample warranty case</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoWarrantyWorkflowText</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty workflow intro</shortDescription>
+        <value>Sample path for a staff walkthrough:</value>
+    </labels>
+    <labels>
+        <fullName>PinewickReturnsDemoWarrantyWorkflowTitle</fullName>
+        <categories>Returns Demo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty workflow title</shortDescription>
+        <value>Illustrative claims workflow</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusTitle</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer return timeline title</shortDescription>
+        <value>Your return status</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusIntro</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer return timeline introduction</shortDescription>
+        <value>Track each return from request through receipt and confirmed credit.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLoading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return status loading message</shortDescription>
+        <value>Loading your return details…</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLoadError</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return status load error</shortDescription>
+        <value>We couldn’t load these return details. Please try again later.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusNoContext</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Missing order context message</shortDescription>
+        <value>Open this timeline from an order’s details to view its returns.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusNoReturns</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No return records message</shortDescription>
+        <value>No returns are linked to this order yet.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusReference</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return reference label</shortDescription>
+        <value>Return reference</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRmaNumber</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA number label</shortDescription>
+        <value>RMA number</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusSubmitted</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Submitted date label</shortDescription>
+        <value>Requested</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusTimelineHeading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return timeline heading</shortDescription>
+        <value>Return progress</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRequestedStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Requested milestone</shortDescription>
+        <value>Return requested</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRequestedHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Requested milestone description</shortDescription>
+        <value>Your request was received by Pinewick.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRmaStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA milestone</shortDescription>
+        <value>RMA issued</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRmaHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA milestone description</shortDescription>
+        <value>Your return authorization will appear when it is confirmed.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusTransitStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>In transit milestone</shortDescription>
+        <value>In transit</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusTransitHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>In transit milestone description</shortDescription>
+        <value>Transit status will appear when confirmed.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusReceivedStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Received milestone</shortDescription>
+        <value>Received by Pinewick</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusReceivedHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Received milestone description</shortDescription>
+        <value>Receipt quantities will appear when recorded.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditedStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credited milestone</shortDescription>
+        <value>Credit confirmed</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditedHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credited milestone description</shortDescription>
+        <value>Credit memo details appear only after they are confirmed.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLinesHeading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return lines heading</shortDescription>
+        <value>Items in this return</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLineLabel</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return line label</shortDescription>
+        <value>Line</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusQuantityReceived</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Received quantity label</shortDescription>
+        <value>Quantity received</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusReceiptPending</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Unconfirmed receipt message</shortDescription>
+        <value>Not yet confirmed</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditHeading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit details heading</shortDescription>
+        <value>Credit details</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditMemoNumber</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit memo number label</shortDescription>
+        <value>Credit memo</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditAmount</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit amount label</shortDescription>
+        <value>Credit amount</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditPending</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit not confirmed message</shortDescription>
+        <value>No credit has been confirmed for display.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLastUpdated</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Last update label</shortDescription>
+        <value>Last updated</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusExceptionTitle</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return exception heading</shortDescription>
+        <value>We need to review this return</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusExceptionMessage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return exception message</shortDescription>
+        <value>Please contact Pinewick support for help with this return.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusEmailSubject</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status update email subject</shortDescription>
+        <value>An update to your Pinewick return</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusEmailBody</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status update email body</shortDescription>
+        <value>A return associated with your order has a new status. Sign in to your Pinewick account to review the latest return timeline and confirmed credit details, if available.</value>
+    </labels>
+</CustomLabels>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ERP_Credit_Memo_Amount__c</fullName>
+    <description>Credit memo amount populated only from confirmed ERP status data.</description>
+    <inlineHelpText>Leave blank until the ERP confirms the credit memo amount.</inlineHelpText>
+    <label>ERP Credit Memo Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <type>Currency</type>
+</CustomField>
