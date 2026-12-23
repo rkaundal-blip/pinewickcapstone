@@ -632,4 +632,268 @@
         <shortDescription>Duplicate order line selection</shortDescription>
         <value>Select each order line only once.</value>
     </labels>
+    <labels>
+        <fullName>ReturnStatusTitle</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer return timeline title</shortDescription>
+        <value>Your return status</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusIntro</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer return timeline introduction</shortDescription>
+        <value>Track each return from request through receipt and confirmed credit.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLoading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return status loading message</shortDescription>
+        <value>Loading your return details…</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLoadError</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return status load error</shortDescription>
+        <value>We couldn’t load these return details. Please try again later.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusNoContext</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Missing order context message</shortDescription>
+        <value>Open this timeline from an order’s details to view its returns.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusNoReturns</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No return records message</shortDescription>
+        <value>No returns are linked to this order yet.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusReference</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return reference label</shortDescription>
+        <value>Return reference</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRmaNumber</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA number label</shortDescription>
+        <value>RMA number</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusSubmitted</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Submitted date label</shortDescription>
+        <value>Requested</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusTimelineHeading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return timeline heading</shortDescription>
+        <value>Return progress</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRequestedStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Requested milestone</shortDescription>
+        <value>Return requested</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRequestedHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Requested milestone description</shortDescription>
+        <value>Your request was received by Pinewick.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRmaStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA milestone</shortDescription>
+        <value>RMA issued</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusRmaHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA milestone description</shortDescription>
+        <value>Your return authorization will appear when it is confirmed.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusTransitStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>In transit milestone</shortDescription>
+        <value>In transit</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusTransitHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>In transit milestone description</shortDescription>
+        <value>Transit status will appear when confirmed.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusReceivedStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Received milestone</shortDescription>
+        <value>Received by Pinewick</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusReceivedHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Received milestone description</shortDescription>
+        <value>Receipt quantities will appear when recorded.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditedStage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credited milestone</shortDescription>
+        <value>Credit confirmed</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditedHelp</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credited milestone description</shortDescription>
+        <value>Credit memo details appear only after they are confirmed.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLinesHeading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return lines heading</shortDescription>
+        <value>Items in this return</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLineLabel</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return line label</shortDescription>
+        <value>Line</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusQuantityReceived</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Received quantity label</shortDescription>
+        <value>Quantity received</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusReceiptPending</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Unconfirmed receipt message</shortDescription>
+        <value>Not yet confirmed</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditHeading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit details heading</shortDescription>
+        <value>Credit details</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditMemoNumber</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit memo number label</shortDescription>
+        <value>Credit memo</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditAmount</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit amount label</shortDescription>
+        <value>Credit amount</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusCreditPending</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit not confirmed message</shortDescription>
+        <value>No credit has been confirmed for display.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusLastUpdated</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Last update label</shortDescription>
+        <value>Last updated</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusExceptionTitle</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return exception heading</shortDescription>
+        <value>We need to review this return</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusExceptionMessage</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return exception message</shortDescription>
+        <value>Please contact Pinewick support for help with this return.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusEmailSubject</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status update email subject</shortDescription>
+        <value>An update to your Pinewick return</value>
+    </labels>
+    <labels>
+        <fullName>ReturnStatusEmailBody</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status update email body</shortDescription>
+        <value>A return associated with your order has a new status. Sign in to your Pinewick account to review the latest return timeline and confirmed credit details, if available.</value>
+    </labels>
 </CustomLabels>
