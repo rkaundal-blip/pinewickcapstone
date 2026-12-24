@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Return_Window_Type__c</fullName>
-    <description>Explicit Standard or Blanket release classification used for return-window policy; never inferred from Account.</description>
+    <description>Explicit Standard or Blanket release classification used for return-window policy; never inferred from Account. Confirm the source before populating.</description>
     <label>Return Window Type</label>
     <required>false</required>
     <type>Picklist</type>

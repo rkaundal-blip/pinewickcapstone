@@ -3,6 +3,8 @@ public with sharing class ReturnEligibilityController {
     private static List<LineData> testLines;
     @TestVisible
     private static Id testOrderSummaryId;
+    @TestVisible
+    private static Map<String, String> verifiedCategoryMappingsForTest;
 
     @AuraEnabled(cacheable=true)
     public static List<EligibilityResult> getReturnableLines(Id orderSummaryId) {
@@ -271,26 +273,27 @@ public with sharing class ReturnEligibilityController {
             return null;
         }
         if (String.isBlank(categoryCode)) {
-            if (normalizedProductCategory == 'Cut to Length'
-                || normalizedProductCategory == 'Hose'
-                || normalizedProductCategory == 'Special Order') {
-                return normalizedProductCategory;
-            }
-            result.message = System.Label.SR12_UnknownCategory;
+            result.message = System.Label.ReturnRequestEligibilityMappingUnverified;
             return null;
         }
 
         String code = categoryCode.trim().toUpperCase();
-        Return_Category_Mapping__mdt mapping = Return_Category_Mapping__mdt.getInstance(code);
-        String codeCategory = mapping == null
-            ? null
-            : normalizeProductCategory(mapping.Eligibility_Category__c);
-        if (codeCategory == null) {
-            if (normalizedProductCategory == 'Cut to Length'
-                || normalizedProductCategory == 'Hose'
-                || normalizedProductCategory == 'Special Order') {
-                return normalizedProductCategory;
+        String codeCategory;
+        if (Test.isRunningTest() && verifiedCategoryMappingsForTest != null) {
+            if (!verifiedCategoryMappingsForTest.containsKey(code)) {
+                result.message = System.Label.ReturnRequestEligibilityMappingUnverified;
+                return null;
             }
+            codeCategory = normalizeProductCategory(verifiedCategoryMappingsForTest.get(code));
+        } else {
+            Return_Category_Mapping__mdt mapping = Return_Category_Mapping__mdt.getInstance(code);
+            if (mapping == null || mapping.Mapping_Verified__c != true) {
+                result.message = System.Label.ReturnRequestEligibilityMappingUnverified;
+                return null;
+            }
+            codeCategory = normalizeProductCategory(mapping.Eligibility_Category__c);
+        }
+        if (codeCategory == null) {
             result.message = System.Label.SR12_UnknownCategory;
             return null;
         }
