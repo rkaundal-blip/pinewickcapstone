@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Return_Eligibility_Category__c</fullName>
-    <description>Product-level return eligibility category used with the ERP category-code policy mapping.</description>
+    <description>Product-level return eligibility category used with the ERP category-code policy mapping. A sample category does not override an unverified ERP mapping.</description>
     <label>Return Eligibility Category</label>
     <type>Picklist</type>
     <valueSet>

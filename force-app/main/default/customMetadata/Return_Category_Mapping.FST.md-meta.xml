@@ -6,4 +6,8 @@
         <field>Eligibility_Category__c</field>
         <value xsi:type="xsd:string">Standard</value>
     </values>
+    <values>
+        <field>Mapping_Verified__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
 </CustomMetadata>

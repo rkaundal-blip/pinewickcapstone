@@ -145,9 +145,37 @@ private class ReturnEligibilityControllerTest {
             new List<ReturnEligibilityController.ReturnSelection>()).size());
     }
 
+    @IsTest
+    static void unverifiedCategoryMappingBlocksOtherwiseEligibleLine() {
+        ReturnEligibilityController.verifiedCategoryMappingsForTest = new Map<String, String>();
+        ReturnEligibilityController.EligibilityResult result = ReturnEligibilityController.evaluatePolicy(
+            Date.today(), 'Standard', 'CHM', 'Standard', 'New'
+        );
+        System.assertEquals(false, result.eligible);
+        System.assertEquals(System.Label.ReturnRequestEligibilityMappingUnverified, result.message);
+    }
+
+    @IsTest
+    static void unverifiedCustomMetadataMappingBlocksProductionPath() {
+        ReturnEligibilityController.verifiedCategoryMappingsForTest = null;
+        ReturnEligibilityController.EligibilityResult result = ReturnEligibilityController.evaluatePolicy(
+            Date.today(), 'Standard', 'CHM', 'Standard', 'New'
+        );
+        System.assertEquals(false, result.eligible);
+        System.assertEquals(System.Label.ReturnRequestEligibilityMappingUnverified, result.message);
+    }
+
     private static ReturnEligibilityController.EligibilityResult policy(
         Date shipDate, String windowType, String code, String category, String condition
     ) {
+        ReturnEligibilityController.verifiedCategoryMappingsForTest = new Map<String, String>{
+            'CHM' => 'Standard',
+            'CTL' => 'Cut to Length',
+            'FST' => 'Standard',
+            'HOSE' => 'Hose',
+            'PWR' => 'Power Tool',
+            'SPO' => 'Special Order'
+        };
         return ReturnEligibilityController.evaluatePolicy(shipDate, windowType, code, category, condition);
     }
 
@@ -160,6 +188,7 @@ private class ReturnEligibilityControllerTest {
     }
 
     private static ReturnEligibilityController.LineData makeLine(Id lineId, Integer lineNumber, Decimal available) {
+        ReturnEligibilityController.verifiedCategoryMappingsForTest = new Map<String, String>{'CHM' => 'Standard'};
         ReturnEligibilityController.LineData line = new ReturnEligibilityController.LineData();
         line.orderItemSummaryId = lineId;
         line.lineNumber = lineNumber;

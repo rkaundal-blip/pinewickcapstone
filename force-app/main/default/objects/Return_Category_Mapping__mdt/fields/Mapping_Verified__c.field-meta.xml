@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mapping_Verified__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>True only after the ERP category code and return policy category are confirmed against authoritative business policy. Sample mappings must remain false.</description>
+    <label>Mapping Verified</label>
+    <type>Checkbox</type>
+</CustomField>

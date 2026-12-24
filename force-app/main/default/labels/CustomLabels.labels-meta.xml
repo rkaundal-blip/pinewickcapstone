@@ -1152,4 +1152,276 @@
         <shortDescription>Approval status write failure message</shortDescription>
         <value>The return approval status could not be saved. Try again or contact your Salesforce administrator.</value>
     </labels>
+    <labels>
+        <fullName>ReturnRequestBlockedSummary</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer-safe return request conflict message</shortDescription>
+        <value>Your return request needs attention. Check your Returns page or contact support for next steps.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestDispatchInProgress</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return request processing status</shortDescription>
+        <value>Your return request is being processed. Check back for an update.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestInvalidSelection</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Invalid return line selection</shortDescription>
+        <value>Select an eligible order line and enter a valid return quantity.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestNoOrder</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order summary unavailable</shortDescription>
+        <value>This order is unavailable for return requests.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestOrderItem</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Fallback order line description</shortDescription>
+        <value>Order item</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestReviewEmailBody</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Review alert email body</shortDescription>
+        <value>Return request {0} needs review. No ERP retry was started. Review the request from the account's Returns page.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestReviewEmailSubject</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Review alert email subject</shortDescription>
+        <value>Return request needs review</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestSignInRequired</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sign-in required message</shortDescription>
+        <value>Sign in to your Pinewick account to submit a return request.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestSubmitFailed</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Generic submit failure</shortDescription>
+        <value>We could not confirm this return request. Check the request status before trying again.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestStatusUnavailable</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Saved request status unavailable</shortDescription>
+        <value>We could not verify this request's status. Check again before submitting it again.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestTitle</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return request form title</shortDescription>
+        <value>Submit a return request</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestInstructions</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return request form instructions</shortDescription>
+        <value>Select eligible order items and quantities for your return request.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestAvailableQuantity</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Available quantity label</shortDescription>
+        <value>Available quantity</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestQuantity</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return quantity label</shortDescription>
+        <value>Return quantity</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestEmailOptIn</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Saved RMA email preference label</shortDescription>
+        <value>Save my preference for future RMA email updates (notifications are not active yet)</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestEligibilityCheckFailed</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return eligibility check could not be completed</shortDescription>
+        <value>We couldn’t confirm return eligibility, so your request was not submitted. Please try again.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestEligibilityMappingUnverified</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligibility mapping is unverified</shortDescription>
+        <value>Return category policy is not yet verified. Your request was not submitted; contact support for next steps.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestSubmitButton</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Submit action label</shortDescription>
+        <value>Submit return request</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestRetrySameAttempt</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Exact-attempt retry action</shortDescription>
+        <value>Retry the same request</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestCheckStatus</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Check saved request status action</shortDescription>
+        <value>Check request status</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestPendingMessage</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Request submitted message</shortDescription>
+        <value>Your return request was submitted. No RMA has been issued yet.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestContactSupport</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Request review next step</shortDescription>
+        <value>Contact support from your account's Returns page for next steps. No automatic retry was started.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestNoEligibleLines</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No eligible items message</shortDescription>
+        <value>No order items are currently available for a return request.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestLoadFailed</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order line load failure message</shortDescription>
+        <value>We could not load this order's return items. Refresh the page or contact support.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestSubmittedStatus</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Submitted status label</shortDescription>
+        <value>Request submitted</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestStatusLabel</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Request status heading</shortDescription>
+        <value>Request status</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestRmaNumber</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA number display label</shortDescription>
+        <value>RMA number</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestStatusClosed</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Closed request notice</shortDescription>
+        <value>This return request is closed. You can start a new request if the items remain eligible.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestOrderSummaryId</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Experience Builder Order Summary property label</shortDescription>
+        <value>Order Summary record ID</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestOpenRequestConflict</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Open request duplicate notice</shortDescription>
+        <value>This order already has an open return request. Review your Returns page or contact support for help.</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestStatusPending</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pending request status label</shortDescription>
+        <value>Pending</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestStatusActionRequired</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Action required request status label</shortDescription>
+        <value>Action Required</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestStatusRmaIssued</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RMA issued request status label</shortDescription>
+        <value>RMA issued</value>
+    </labels>
+    <labels>
+        <fullName>ReturnRequestLoading</fullName>
+        <categories>Returns Request</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Loading spinner description</shortDescription>
+        <value>Loading return request</value>
+    </labels>
 </CustomLabels>
